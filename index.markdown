@@ -12,4 +12,6 @@ Remote sensing data (also referred to as Earth observation or satellite data) ha
 
 * The third [Machine Learning for Remote Sensing Workshop](https://ml-for-rs.github.io/iclr2025/) took place at [ICLR 2025](https://www.iclr.cc/Conferences/2025) in Singapore on April 27th 2025.
 
-* The fourth [Machine Learning for Remote Sensing Workshop](https://ml-for-rs.github.io/iclr2026/) will take place at [ICLR 2026](https://www.iclr.cc/Conferences/2026) in Rio de Janeiro on April 26th or April 27th, 2026.
+* The fourth [Machine Learning for Remote Sensing Workshop](https://ml-for-rs.github.io/iclr2026/) took place at [ICLR 2026](https://www.iclr.cc/Conferences/2026) in Rio de Janeiro on April 27th 2026.
+
+* The fifth [Machine Learning for Remote Sensing Workshop](https://ml-for-rs.github.io/iclr2027/) will take place at [ICLR 2027](https://www.iclr.cc/Conferences/2027) in San Francisco on April 29th or April 30th, 2027.
